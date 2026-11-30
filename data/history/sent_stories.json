@@ -1,71 +1,5 @@
 [
   {
-    "title": "Michigan pension fund drags Intel to court after 29% stock plunge in a day wiped out $140 billion in market value",
-    "url": "https://www.livemint.com/companies/news/michigan-pension-fund-drags-intel-to-court-after-29-stock-plunge-in-a-day-wiped-out-140-billion-in-market-value-11794795451046.html",
-    "category": "top_5",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "AI Decision-Making in Supply Chains: Who Answers When the Algorithm Decides?",
-    "url": "https://www.supplychainbrain.com/blogs/think-tank/blog/15883289/ai-decisionmaking-in-supply-chains-who-answers-when-the-algorithm-decides",
-    "category": "top_5",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "Adforus Posts Q3 Revenue of 18.6 Billion Won... \"Record Quarterly Results\"",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52b01xNDFIR2h2bTMwVnJpYkJyeW0xWFhpaWEwdW1uRWNSWlkyUGRFbnZfRFlaU3d4dEJTX3ZreDFXbEVfdUxfeFlPRUpJUW5tTHJMWU1ZbGRxY1M2MVRpRVhaemNQb3AwQ1NtSUl2clZiV3JFWnBXTGh0NA?oc=5",
-    "category": "top_5",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "West Asia conflict weighs on India's mid-sized IT firms as clients defer spending",
-    "url": "https://www.livemint.com/industry/infotech/west-asia-war-israel-iran-indian-it-companie-11794732445196.html",
-    "category": "top_5",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "Embattled Jensen Huang is discussing comeback as Nvidia CEO amid mounting pressure on board to reinstate him: Report",
-    "url": "https://www.livemint.com/companies/people/embattled-jensen-huang-is-discussing-comeback-as-nvidia-ceo-amid-mounting-pressure-on-board-to-reinstate-him-report-11794791966079.html",
-    "category": "top_5",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "Step inside Amitabh Bachchan’s Juhu Bungalow Jalsa worth ₹100 cr, features private gym, recording studio, garden",
-    "url": "https://www.livemint.com/industry/real-estate/step-inside-amitabh-bachchan-s-juhu-bungalow-jalsa-worth-rs-100-cr-features-private-gym-recording-studio-garden-11794765591394.html",
-    "category": "operations",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "Nevoya to Support Meta with 25 BEVs on Southwestern Route",
-    "url": "https://www.supplychainbrain.com/general-scm/green-energy/article/16425622/nevoya-to-support-meta-with-25-bevs-on-southwestern-route",
-    "category": "operations",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "Are Critical Industrial Metals in for a Decade-Long Price Rise?",
-    "url": "https://www.supplychainbrain.com/scb-features/article/16425608/are-critical-industrial-metals-in-for-a-decadelong-price-rise",
-    "category": "operations",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "Humedics, Q3 operating profit up 11% year-on-year… driven by expanded sales of aesthetic products",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Edzd0MU9lTUxuNkEzVS01RkFaMHBrSUhxNkdoNTdEQlB4dnFENUQweWJEemt1eHc5QWNBWnZlSURXcHRfQ3AycWNlTm5QRHV5MHRHY2gweVRrczdiTTNHb2FoVzBJb1FKUERXQ2Nn?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "DiveIn Media Secures Investment to Advance Influencer Campaign Reporting",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORk1FLXZKcVI2d0xEMEZiTlpyRmpPN3JjV2p6VFdBa0lLbTliSktmc3ZDa2NINFdsV2VyUUFmcjVtcThwenVkX3M0aVNnZ1B3ZEFyNGhYMjY2c3NJY3VGUlUyMk5IcC1takd6N3NSc25qeWNxQnpISmt3RDdhNUcyYk5fZndrczVQNlZZczlLRkFLaWtfYlRDYmZvdjF3NWZicHlPZ0h5emVHZ0RlZm1YZlRKWEdLakF3elE?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
-    "title": "SleepyCat’s Direct-to-Consumer Brand Strategy in Sleep Solutions",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkl5ZW14ZXdCMFF3M28yd3AxeDRtRndZNkp6eWJPRjFaQmJvTzdTdGtlZVpWN05tcEZSd0lSZWpEdjBDUENmVUxMSmYtck16ZERxMlUzUkw4bXhObXZFWEVGak5qU2lJUEtUbnNscGcydzRRRUNwNDhYSEk5bFpXN2RVMUNDNWNCNFAzZlpDSGkwc3RvcGFsc2h2VzJUdw?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-11-16T08:17:24.780872+00:00"
-  },
-  {
     "title": "Shapoorji Pallonji to develop 900-acre township in Mumbai-Pune corridor, targets ₹6,000 cr revenue from housing plots",
     "url": "https://www.livemint.com/industry/real-estate/shapoorji-pallonji-to-develop-900-acre-township-in-mumbai-pune-corridor-targets-rs-6-000-cr-revenue-from-housing-plots-11794831135311.html",
     "category": "top_5",
@@ -922,5 +856,71 @@
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlJNSklGUjJOS1otYVhJNDZSU0VVQ3JzbjdxUktWVl8yU0R2c2Vpd2FES3NPdTJMWUtBWG43LUlkRUtjTTNONTVZNDJTM29reEktVEFfTEJSXzJzSms4Qm00anlmMU5ycFdZTlpvYXBESmFVTnJuM256aEtlclBDS203VjBCS0NQMVItejJyUmhLSDQtajM3QUNRUjZ4RmJCQXVxS3NfcFNYYUdSZDJsTnRNSmdmQW5pLUlFdmZobTZSRnJqZEpsNm5B?oc=5",
     "category": "marketing",
     "sent_at": "2026-11-29T09:03:49.254458+00:00"
+  },
+  {
+    "title": "Supply Chain Transformation Is, First and Foremost, a Leadership Challenge",
+    "url": "https://www.supplychainbrain.com/blogs/think-tank/article/16543074/supply-chain-transformation-is-first-and-foremost-a-leadership-challenge",
+    "category": "top_5",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Coal India enters the race for Actis-owned BluPine Energy in $1.8 billion deal",
+    "url": "https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html",
+    "category": "top_5",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Mercedes-Benz reactivates exit scheme, offers employees severance packages of up to ₹4.3 crore: Report",
+    "url": "https://www.livemint.com/companies/news/mercedesbenz-reactivates-exit-scheme-offers-employees-severance-packages-of-up-to-rs-4-3-crore-11796028788996.html",
+    "category": "top_5",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "The 20-year lock-in: why India's data centre deals are becoming long",
+    "url": "https://www.livemint.com/industry/the-20-year-lock-in-why-indias-data-centre-deals-are-becoming-long-11795922708933.html",
+    "category": "top_5",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Tata Sons board set to meet on Monday after Bombay HC refuses deferment amid leadership dispute",
+    "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-board-meeting-set-amid-high-court-ruling-in-leadership-dispute-over-n-chandrasekarans-reappointment/articleshow/136263354.cms",
+    "category": "top_5",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Amaravati Outer Ring Road: NHAI splits ₹15,116-crore project into two packages, check route details",
+    "url": "https://www.livemint.com/industry/infrastructure/amaravati-outer-ring-road-nhai-splits-15-116-crore-project-into-two-packages-check-route-details-11795961670047.html",
+    "category": "operations",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Regional content is climbing OTT charts, but are theatrical films driving the growth alone?",
+    "url": "https://www.livemint.com/industry/media/south-indian-films-regional-ott-content-challenges-hindi-dominance-11795942202701.html",
+    "category": "operations",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Navi Mumbai airport faces crisis? Lufthansa, Emirates among 9 airlines halt cargo flights, says report – here's why",
+    "url": "https://www.livemint.com/industry/infrastructure/navi-mumbai-airport-faces-crisis-lufthansa-emirates-among-9-airlines-halt-cargo-flights-says-report-heres-why-11795946467340.html",
+    "category": "operations",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "How brands can turn consumer moments into stories that resonate",
+    "url": "https://www.marketingdive.com/spons/how-brands-can-turn-consumer-moments-into-stories-that-resonate/875579/",
+    "category": "marketing",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Marketers don’t need more AI tools. They need AI that actually helps.",
+    "url": "https://www.marketingdive.com/spons/marketers-dont-need-more-ai-tools-they-need-ai-that-actually-helps/875005/",
+    "category": "marketing",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
+  },
+  {
+    "title": "Beyond ad revenue: How Samay Raina’s 1M paid members could shift creator-brand power dynamics",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR0haQXZna1hjYVJHamRoTHJvOVo0TE1QcF8xRHJOck82ZGtuXzVSeUxzOVJwYzQ0THZuTFNTRjNQck5pdTA0aERHRFd5Smloazg5Z21TMktQbTNUSlZFVThzN3dxV1VZRUVzamc2OEJ3T1EtRHNZUWhzTUlTTkxaR0k2Zm1GVlFfbDBTOWFNaTNmRUMtNUFIdmtxX2JsMUcxQ1BvMGxPNVFEZXNpZ2taaGt0R09tZ0MtT1MtaGxMZDQ5cXpQTU8teVNkdVQ3Vnk0QjdaNU1QVUZMMk91emNXY2M2QTlIMnfSAewBQVVfeXFMTWdlRWZUN0lYUmxGRGl5M1JqbEdHRGZ0dVM0eVktNkdnd2lRUVpZazdkVmp2a1Q1RTVxMHZwOUFhVUQ5M1ZVU2lwb091TUF5bXhiNU1kT1ZSb1REaUdGQk5WX3MyazFRMmFMalN1N0FkbWpSeTdWZ2IxYUFYQTVpWlE1NGNTV1MzQ3R3bktuZ2g2cmNCdWhMU25FdTlzWEJyWV9ZZ2ZTRzdNRGRpa1YzME9sZnVKUEllTHM4WUUwN0l3QzZPcjMydFh1Rm1Yb1NPZ1JLckIzdmIzZVBxMFRFeVBoY28tbEdBMzR5Y0M?oc=5",
+    "category": "marketing",
+    "sent_at": "2026-11-30T10:14:03.780130+00:00"
   }
 ]
