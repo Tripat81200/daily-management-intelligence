@@ -1,71 +1,5 @@
 [
   {
-    "title": "Anthropic raised $81 billion in IPO despite $104 billion loss: Why Wall Street is betting big on Claude",
-    "url": "https://www.livemint.com/companies/news/anthropic-raised-81-billion-in-ipo-despite-104-billion-loss-why-wall-street-is-betting-big-on-claude-11795049829392.html",
-    "category": "top_5",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "BNSF Files Detailed Opposition to UP-NS Merger",
-    "url": "https://www.supplychainbrain.com/logistics/rail-intermodal/article/16541991/bnsf-files-detailed-opposition-to-upns-merger",
-    "category": "top_5",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "Blackstone stake buy to support IIFL Finance's capital needs: Fitch Ratings",
-    "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/blackstone-stake-buy-to-support-iifl-finances-capital-needs-fitch-ratings/articleshow/135979535.cms",
-    "category": "top_5",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "State-run banks' net profit rises 17% to record ₹1.1 trillion in H1FY27",
-    "url": "https://www.livemint.com/industry/banking/publicsector-banks-post-record-rs1-1-trillion-profit-in-h1fy27-their-books-cleanest-in-years-finance-ministry-11795018694429.html",
-    "category": "top_5",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "Masayoshi Son’s Anthropic regret: ‘I wish I’d invested back then’ as AI startup heads for IPO",
-    "url": "https://www.livemint.com/companies/people/masayoshi-son-s-anthropic-regret-i-wish-i-d-invested-back-then-as-ai-startup-heads-for-ipo-11795055869562.html",
-    "category": "top_5",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "The Five Barriers Keeping AI Agents Out of Supply Chain Planning",
-    "url": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16425619/the-five-barriers-keeping-ai-agents-out-of-supply-chain-planning",
-    "category": "operations",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "SpiceJet plans ₹5,500 crore fundraise, more than its reported debt",
-    "url": "https://www.livemint.com/industry/spicejet-5-500-crore-fundraise-reported-debt-11795001899999.html",
-    "category": "operations",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "Good news for Dwarka, Najafgarh, Rohini residents! 8 new Delhi Metro corridors proposed under Phase V(B); check routes",
-    "url": "https://www.livemint.com/industry/infrastructure/good-news-for-dwarka-najafgarh-rohini-residents-8-new-delhi-metro-corridors-proposed-under-phase-v-b-check-routes-11795073047580.html",
-    "category": "operations",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "Maker’s Mark spotlights signature red wax top in visual refresh",
-    "url": "https://www.marketingdive.com/news/makers-mark-sees-red-with-visual-refresh-spotlighting-signature-wax-top/874975/",
-    "category": "marketing",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "White Pearl Technology Group strengthens Digital Marketing business with new customer agreements worth over SEK 3.1 million",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPTWtQb0hpdFpPUGw2cnpTRG13dlBhM3VQSGIwT1M3dzcwS2hMVVI3LTFJbERkeG5IUlY1c2s4WExBcjdILVJ0VzB1cGVaSDlrRnlzOTVqVDhOVTFjNXhaNmx1WU80X002VmxQVi1PczJmUmx2eDBxRzZ0aGhuWG15OVhFX2dlTVBJWU5ZTW1ydDVJYVViYk9PTzhyamxMU055aTVuNkp3U2VSQWstX215VGpkX3d2MzZYX2p6M0hGbndROVVwSzVISGxkVGdWX09VaG9YdnRfaXA2WGNJNW56c0tGLTNQU21NSkFzd21URDZOMTM0elpUNzJ0dGpXNnNVRDhsZ2t0UUZxSDRzRVBUUGF2WHViUEU0?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
-    "title": "Paid media now plays largest role in brand-funded creator growth: report",
-    "url": "https://www.marketingdive.com/news/paid-media-now-plays-largest-role-in-brand-funded-creator-growth-report/875032/",
-    "category": "marketing",
-    "sent_at": "2026-11-19T09:06:20.476624+00:00"
-  },
-  {
     "title": "Bumble cozies up to Alix Earle in attempt to convert Gen Zers",
     "url": "https://www.marketingdive.com/news/bumble-cozies-up-to-alix-earle-in-attempt-to-convert-gen-zers/875123/",
     "category": "top_5",
@@ -922,5 +856,71 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVhZT1FNQnkwM0VjZUF5b1JidXRoYVgxQ3h4Zm5MdU5rcEdMTHppcXlDdUhZVzA2RS1RbHFuSW1acjJJbGtzNHJRVkRKVVVoaFV2cGxfRHNWdThLUEtKalJOVUE4elB4VGZfclVna2NtNWlsS1Z2TUJmV0NvNkFCWnYxS0VBc0hhTHhhLVNjX2RwQ1lhZW53MnJ6NA?oc=5",
     "category": "marketing",
     "sent_at": "2026-12-02T23:02:46.019927+00:00"
+  },
+  {
+    "title": "No agreement yet on Tesla-SpaceX merger, says Robyn Denholm as Musk's $3.5 trillion deal remains uncertain",
+    "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/no-agreement-yet-on-tesla-spacex-merger-says-robyn-denholm-as-musks-3-5-trillion-deal-remains-uncertain/articleshow/136437205.cms",
+    "category": "top_5",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "Insolvency talent pool entries dwindle even as cases rise",
+    "url": "https://www.livemint.com/industry/ip-registrations-ibc-ibbi-bankruptcy-11796210000313.html",
+    "category": "top_5",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "At Flipkart, new CEO Rohit Bhagat inherits a business in transition",
+    "url": "https://www.livemint.com/companies/at-flipkart-new-ceo-rohit-bhagat-inherits-a-business-in-transition-11796294908483.html",
+    "category": "top_5",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "Big on size, short on buyers: Inside India’s ₹62-trillion bond market trap",
+    "url": "https://www.livemint.com/industry/banking/india-62-trillion-corporate-bond-market-liquidity-gap-11796288914517.html",
+    "category": "top_5",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "Tata Sons creates IPO taskforce to list in the second half of 2027",
+    "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-creates-ipo-taskforce-to-list-in-the-second-half-of-2027-noel-tata-saurabh-agrawal-ankur-verma/articleshow/136422358.cms",
+    "category": "top_5",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "UPS CEO Says Early Holiday Package Volumes At or Above Retailer Forecasts",
+    "url": "https://www.supplychainbrain.com/logistics/parcel-express/article/16579789/ups-ceo-says-early-holiday-package-volumes-at-or-above-retailer-forecasts",
+    "category": "operations",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "For Manufacturers, AI Replaces Tasks, Not Talent",
+    "url": "https://www.supplychainbrain.com/industries/industrial-manufacturing/article/16424552/for-manufacturers-ai-replaces-tasks-not-talent",
+    "category": "operations",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "RBI makes bank boards accountable for AI model risks, allows more flexibility",
+    "url": "https://www.livemint.com/industry/banking/rbi-makes-bank-boards-accountable-for-model-risks-allows-more-flexibility-11796311128027.html",
+    "category": "operations",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "What Zeta’s record Tealium deal says about its M&A strategy and martech in the era of a two-track internet",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRURJcVNPVm1mTktQV2w0d20wQnp3VW9rU2FoRFdVREowaFBpYVRGRUN0VzdISkZhUDVsZUFFelVueUlTaUdaTy1nb2ppajN5aXd1VkJtWkE2bURuS2M4SkVIaVliR3hpRGFwbUpMTll5VktXdFV0bFludDFBS2NMTUhVamdYVDNBb0hRcEFwY19DeldqY2Jra1ZCM0Ywc1hFXzc2bnRHMU9BYVlwMXNaWnJacWk2QmZ5RUhldWY2VFlvUzM3bjhjZ0t0cXVTbGJD?oc=5",
+    "category": "marketing",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "Rethinking Ski Resorts Pricing Strategy: Dynamic Inventory Control - By Dr. Cindy Heo",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85UkJUMFBjb1Q2NkdfV0hmUXkxTHEwX0JwTHNrcGlaOC1lOEVSazJ0aXdYNDdjR0djX0lzNDdoTGd5X2NSVGlIZlV2UGhKaDNiR0xSeUJZYndKQmlxbGl6MXh3?oc=5",
+    "category": "marketing",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
+  },
+  {
+    "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
+    "url": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
+    "category": "marketing",
+    "sent_at": "2026-12-04T02:18:52.543821+00:00"
   }
 ]
