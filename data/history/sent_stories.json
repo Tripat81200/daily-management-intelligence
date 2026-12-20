@@ -1,71 +1,5 @@
 [
   {
-    "title": "‘No more wafers’: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
-    "url": "https://www.livemint.com/companies/news/no-more-wafers-tsmc-ceos-joking-remark-flags-ai-chip-supply-crunch-as-company-adds-100-billion-to-us-investments-11796439158126.html",
-    "category": "top_5",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "Microsoft offers buyouts to 60,000 staff as CEO Satya Nadella flags AI workforce shift: 'You can vote with your feet'",
-    "url": "https://www.livemint.com/industry/infotech/microsoft-offers-buyouts-to-60-000-staff-as-ceo-satya-nadella-flags-ai-workforce-shift-you-can-vote-with-your-feet-11796396710428.html",
-    "category": "top_5",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
-    "url": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
-    "category": "top_5",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over ‘material weakness’",
-    "url": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html",
-    "category": "top_5",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk",
-    "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580013/oecd-ai-borrowing-iran-war-put-global-economy-at-growing-risk",
-    "category": "top_5",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
-    "url": "https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16579946/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high",
-    "category": "operations",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "Traffic Congestion Cost Trucking Industry $128B in 2024",
-    "url": "https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16579934/traffic-congestion-cost-trucking-industry-128b-in-2024",
-    "category": "operations",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "AI BOMs Aren't the Only Governance Gap",
-    "url": "https://www.supplychainbrain.com/blogs/think-tank/article/16425099/ai-boms-arent-the-only-governance-gap",
-    "category": "operations",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "Influencers are changing holiday marketing: What advertisers need to know",
-    "url": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
-    "category": "marketing",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "Queen’s developing new brand strategy ahead of its 200th birthday",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUF1RElwXzlrN3Ftb2pDNVQtTWY3QXpYcUhOSmFDZ3I3VWFid09fTnFmMlJRamV4V1V5c2FxanhxZFFVUTVsMnAxZHZ6TTg1R181RzQ5dlhfYjFsbzc3RHE0NmZNSHI0bFR3eTNLc0ZnV1BhSWZROUgxcTdQTHVXdFNPcjNNT2VHT255TEl1bmNCRVM2OTJFdmp3?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
-    "title": "How the luxury watch brands are pivoting their brand strategy",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzVyZ0xLZ1BUVkVydGZkTnlMcl9JMThlckw4OXBMbGx2cEVEV1RReTc4cU9vMVVDSDI5MmJRMmtUSlJIUWx4Z2tqdTlGRkVzWlFLbHJoeUZycVdTZ0Z0MDN6UGI3SzBNekpUWnFzUVdRSFNUbUVqV0R4YjBPRF91NW1jeHNzTVgybExIaURvdm01d050cDJOREpFbEFLamFvZW1rZlVUQzdSSTQwZGM5TDlJQ3Q?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-12-05T09:30:13.694157+00:00"
-  },
-  {
     "title": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
     "url": "https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html",
     "category": "top_5",
@@ -988,5 +922,71 @@
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbnZrcDFEMXFMTU43Z3VadjN2SmIxdUF0ZzdrWnA0Tmx2dWhPTThXNWpzdm1tWnpfWl92SjB4OVFyX2R3NEt4OHVUQkUxZWR1SlB6d1JsVm5xY3ppSDIzZ3VoaWZvTU9TR3JUdW1TTXhHVGZvS2p3MVktblZaejhMZ3ZZajlXWnJIbHVNOGZ4MV9QVFVXNF9kdktXN2RnaFVOSE1COFhILTFNX0YyajVwZ1lNZy0xLWk0NXp2QVJ4Y0d0ZGR2TTJuNXdIXzBLdXhtT3AyelI4RENRXzRBd3RlZUc2bFlxM1J2?oc=5",
     "category": "marketing",
     "sent_at": "2026-12-19T06:42:34.151968+00:00"
+  },
+  {
+    "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
+    "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html",
+    "category": "top_5",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Inside Sachin Tendulkar’s 3 major property investment worth ₹116 crore: Dorab Villa, Rustomjee Seasons and Lonavala land",
+    "url": "https://www.livemint.com/industry/real-estate/inside-sachin-tendulkar-s-3-major-property-investment-worth-116-crore-dorab-villa-rustomjee-seasons-and-lonavala-land-11797686668661.html",
+    "category": "top_5",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Central Noida set for realty boost; Birla Estates unveils ₹5,300 cr housing project with 3, 4 BHK flats — Details here",
+    "url": "https://www.livemint.com/industry/real-estate/central-noida-set-for-realty-boost-birla-estates-unveils-rs-5-300-cr-premium-housing-project-with-3-4-bhk-flats-11797666443187.html",
+    "category": "top_5",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Regional music gains ground as India's streaming tastes go multilingual",
+    "url": "https://www.livemint.com/industry/media/regional-music-india-haryanvi-songs-spotify-wrapped-2026-music-streaming-11797582002133.html",
+    "category": "top_5",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Will Complete Acquisition Of Ford India's Plant In January: Tata Motors",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTNDZVMzN1o2ajhlTnd3ODlEa09sdnpPeFo1eF9wYUJYZHE5alJKODl4WVVmOXY0SWdabnRRREh2Wk90TGJ3WWs5VlFVdGpPLUZQeXZNZGNpeHVKa0F6aDBZOUNzT0xoSUh2NWtncHNTNUJBd2cwMFZVSzdrVk9ldEk1QWRtQ0tkajFuVU5YMEdVa3lSR19pckwtUDJUdDRuRElqX3hPUUdPVkxxWWl2eFVSTE9NTFROaGlwbVlmc9IBxwFBVV95cUxPNlhnRUNJNXdsQzNPLXV0STVoLTNkWnU3Sno4ZURpYWhBbVJ0UTdLb0dma3IxX1picnBPNUc3VmdGb3phN0o3a2xzQldFQWs3MDlxLXVETEJvcFJISHRLWlFJd1BvRkZRMU05Zk5Td1I2UHdpUzRxOHJ4YjhWem5pRDZ4TjdKd0swMFdXajkwTGR1V0VXMmR5bVRNbGViaHhRT195ZUlCTDh3VWVhZk9sQTU1OHRidFR6S19oM1lnNnRXWUtOSnBj?oc=5",
+    "category": "top_5",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "UAE-based PAPITA.co in India: Doorstep delivery with prepaid customs duties for consumer electronics- What all it offers",
+    "url": "https://www.livemint.com/industry/retail/uaebased-papita-co-in-india-doorstep-delivery-with-prepaid-customs-duties-for-consumer-electronics-what-all-it-offers-11797698757684.html",
+    "category": "operations",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "As China builds direct channels for key minerals, its Peru port investment pays off",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcDhrQS1ZRllLWThyQTNQQWNGS19xaWVCcVgwWmZHRXF3MzJoc2hvWDE2bzlndjBSdld2Y0R0QXZ6cVdVM1hmdmxfazE2R3ZQejBZZmEwMDUxdE0xUmVONG9MTGZ3YTAwckdSMkd4eHpHdWxCOVU2TkFHS0dRZTRheDRSWks0MVRYa0d3ekxTVUJ5ak13MjVzNWxGN3BRSGZ5SFVpTGVuT2FGaHlVb0FHT3ljSFRIclA1VFV6TjdrZng4eDdGVmR0MHNR0gHKAUFVX3lxTE04ZEpYdE11VHJZNzROVDhwTHpUZ1FtdlhpMFJ4T043NE5aVHhkMXNCcHhRcXFKS0pHVHVfdzFzQUk5MzlNei12UEpyWjNvT3VTazEtZUtPYjV1Y3h1LWxwYmVPU05mYTFBT2xUMTFRS1czY2VIUUphb1prOXBPTEU0RG5ZWnd2RlVNN2dSRVZrSVlvTjVQSDZwSHhNcXZTSTJYbldqS3ZtUUl4REttSU4ySFhDTU9MdXA4MU0xVDhtSDBVOXJyRjB0R2c?oc=5",
+    "category": "operations",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Maharashtra Bank Cyber Attack: ₹92 crore defrauded from two major accounts, one linked to govt scheme — What we know",
+    "url": "https://www.livemint.com/industry/banking/bank-of-maharashtra-s-rs-92-crore-fraud-two-major-accounts-one-linked-to-govt-scheme-targeted-what-we-know-so-far-11797738241128.html",
+    "category": "operations",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Beyond Customer Acquisition: Why Retention and Unit Economics Matter for Business Growth",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQmRtTmlIczVhaHFlcjAxY0EzZmx6V1RQZWVTUjlFOXE2WlJqZmU3a2s4OTlFbk9TMmN6a0JpcjJwWU5WbWJVeVVHR0lnWDZQNGlPU054Q2FtMy0xM2xSbzVnc2N5OE9sMmI3dnRnLWNCb240QVp2eWJPUUwwUmoxUjc0WG14MTl1WlZqemZYVzU4U3FKVFVtVGF3ZHdmU3VqeU1GZHF3TWt4VC1NM0JWRDdKYlNyS2QteVJSeWt0U0tJbFU?oc=5",
+    "category": "marketing",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Vanilla takes root in Bangladesh",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVg1TjVtZkdMRzlyNGlrb1I2eFItSTFCQ1dyQ0dvejVPWEJkb2x1d0JGUUd0cWxYWHRoenZLbmN0T0dhaFF3c2tvcGt5Ukw1RFdQQm42OWl6ZzdXdzFGakJMUXBoUlMzOERFRGJSMW9QSzUwNk93NTZnMmJTSTZQRUVPVU4tZw?oc=5",
+    "category": "marketing",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
+  },
+  {
+    "title": "Titanium Marketing - SEO and Content Agency",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53Z1J0dFB0RFpfYm5wTnVrNzBMSWhDa1VIdVgteHhQdjdIcGpMN3dWNUI2RW9pVXgtejBtRS1nS18tWDJuamc3Ml9wbUE4YTg?oc=5",
+    "category": "marketing",
+    "sent_at": "2026-12-20T06:51:22.174025+00:00"
   }
 ]
