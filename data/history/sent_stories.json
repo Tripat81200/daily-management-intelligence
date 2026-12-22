@@ -1,71 +1,5 @@
 [
   {
-    "title": "Bain-backed WHI Holdings likely to delay final IPO pricing announcement amid cyberattack | What we know",
-    "url": "https://www.livemint.com/companies/news/bainbacked-whi-holdings-likely-to-delay-final-ipo-pricing-announcement-amid-cyberattack-what-we-know-11796612797919.html",
-    "category": "top_5",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "Noida Airport targeting the launch of international operations by early 2027: Schnellmann; construction underway",
-    "url": "https://www.livemint.com/industry/infrastructure/noida-airport-targeting-the-launch-of-international-operations-by-early-2027-schnellmann-construction-underway-11796628485028.html",
-    "category": "top_5",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "Tamil Nadu emerges as FMCG battleground for new and premium products",
-    "url": "https://www.livemint.com/industry/retail/tamil-nadu-emerges-as-fmcg-battleground-for-new-and-premium-products-11796548918664.html",
-    "category": "top_5",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "Polyhose India explores minority stake sale to raise up to $150 million",
-    "url": "https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html",
-    "category": "top_5",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "Jaypee homebuyers wait for possession even after 16 years; 17,500 buyers caught in prolonged housing crisis",
-    "url": "https://www.livemint.com/industry/real-estate/jaypee-homebuyers-wait-for-possession-even-after-16-years-17-500-buyers-caught-in-prolonged-housing-crisis-11796563775910.html",
-    "category": "top_5",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "New personality-rights platform launched as AI deepfakes test celebrity brand value",
-    "url": "https://www.livemint.com/industry/media/new-personality-rights-platform-launched-as-ai-deepfakes-test-celebrity-brand-value-11796372833110.html",
-    "category": "operations",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "APL Apollo bets on Tata Steel partnership to expand European presence, take on larger rivals",
-    "url": "https://www.livemint.com/industry/manufacturing/apl-apollo-tata-steel-partnership-global-expansion-europe-11796617408678.html",
-    "category": "operations",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "Capital gains: Bollywood attracts a new generation of producers—from corporate groups to independent names",
-    "url": "https://www.livemint.com/industry/media/new-film-producers-enter-hindi-cinema-as-box-office-booms-11796544867677.html",
-    "category": "operations",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "How global brands can balance scale and local relevance in 2027",
-    "url": "https://www.marketingdive.com/spons/how-global-brands-can-balance-scale-and-local-relevance-in-2027/875580/",
-    "category": "marketing",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "Fibe acquired 59.58% of new customers at zero direct acquisition cost",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDdGZFhlOFNPT0xmZE1xTnFpTEdQTU5yQW9JcnRCTWJKZU93a1dXV3MtWjE3WlFyMVNXSzFSdmVkWjBWWkNXSnQweS1BZllhMVhvY0l5WG1tODVES0xDWlRWcFdoZ1pxaG1KOEIxR0pTakhQRDNCSEl4dnlzZ3JyNHdNVXViS2VvVS1HSE1FaDY0cDF2WW1WYm9VNzNvdkNKUzVmZWFWS0QwZ0R6dWdHOEFBbWo?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
-    "title": "EMPG's IPO oversubscribed 1.54 times",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFFEa1EyRG5mZ1E5VXc1aWV5ZVlFc21CTFRFc2w3UDlza1ZsMUxDM0ZydGVsbXJXbExEdEtrZ1NSYmFsNGZISklhdXl2UVJ2UWtrdG1saVhJQzR6QjBkUnhkekZ0NEEzWnEyQVBPeC1QRFl1MEpsNDFnZ042bHJNNExHZFRQNkVwZmg0Vm9sSQ?oc=5",
-    "category": "marketing",
-    "sent_at": "2026-12-07T10:13:29.499289+00:00"
-  },
-  {
     "title": "Mercedes-Benz workers in Germany agree to work 2.5 extra hours a week without additional pay to prevent factory closures",
     "url": "https://www.livemint.com/companies/news/mercedesbenz-employees-in-germany-agree-to-work-2-5-extra-hours-without-additional-pay-to-prevent-factory-closures-11796713880580.html",
     "category": "top_5",
@@ -988,5 +922,71 @@
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHRCMFdVa1hLV29kQWVoTFNrTWRPN09jYlFzOHNOYzF4M0RNanJKQ2Q2MDE4NFVMa1Q2YVI5LWdSN3IzMVcwdjJsanpYekNNb2kyTWNSNG9KM3loOERKVTgtMmlUUTRTTGpmUjAtMjQ1UUVyb2VCcFR5cU51SHZGeTJn?oc=5",
     "category": "marketing",
     "sent_at": "2026-12-21T07:37:26.445969+00:00"
+  },
+  {
+    "title": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester",
+    "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/",
+    "category": "top_5",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "Traya raises ₹500 crore from Verlinvest at ₹3,200 crore valuation",
+    "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html",
+    "category": "top_5",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "IndiGo Ventures makes undisclosed investment in NuPlay AI, to develop AI-led solutions for customer service",
+    "url": "https://www.livemint.com/companies/news/indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-customer-service-11797909385650.html",
+    "category": "top_5",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "Shyam Metalics to expand presence in higher-value steel with ₹1,800 cr investment in pipe, cold rolling facilities",
+    "url": "https://www.livemint.com/companies/news/shyam-metalics-to-expand-presence-in-higher-value-steel-with-rs-1-800-cr-investment-in-pipe-cold-rolling-facilities-11797920853310.html",
+    "category": "top_5",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "The 3D edge: Higher ticket prices, bigger box office",
+    "url": "https://www.livemint.com/industry/media/3d-movies-box-office-collections-india-ramayana-spider-man-11797843515875.html",
+    "category": "top_5",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "Mint Explainer: Why has the govt halted fresh applications for its rooftop solar scheme?",
+    "url": "https://www.livemint.com/industry/why-has-the-govt-halted-fresh-applications-for-its-rooftop-solar-scheme-mint-explainer-11797910222908.html",
+    "category": "operations",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "Premium leisure flyers reshaping airline profits as many carriers struggle to earn more than a cup of coffee: McKinsey",
+    "url": "https://www.livemint.com/industry/premium-leisure-flyers-reshaping-airline-profits-as-many-carriers-struggle-to-earn-more-than-a-cup-of-coffee-mckinsey-11797913920650.html",
+    "category": "operations",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "U.S. Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case",
+    "url": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582521/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case",
+    "category": "operations",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "Nike slashes brand marketing investment, shifts spend to local level",
+    "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/",
+    "category": "marketing",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "Inside General Mills’ strategy for keeping nostalgic marketing fresh",
+    "url": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/",
+    "category": "marketing",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
+  },
+  {
+    "title": "Sam’s Club rolls out new ad options as e-commerce surges",
+    "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
+    "category": "marketing",
+    "sent_at": "2026-12-22T07:45:47.687915+00:00"
   }
 ]
